@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Primer Encuentro | Planeta 3.21</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+        <link rel="stylesheet" href="assets/css/gallery.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+</head>
+<body class="grey-bg">
+
+<nav class="navbar-interna">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">Planeta<span>3.21</span></a>
+        
+        <div class="nav-actions">
+            <a href="index.html" class="btn-volver">
+                <i class="fa-solid fa-arrow-left"></i> Volver
+            </a>
+        </div>
+    </div>
+</nav>
+
+    <header class="section-padding text-center">
+        <div class="container">
+            <span class="section-tag azul">Nuestras Memorias</span>
+            <h1 class="title-main">Primer Encuentro <span>Azul</span></h1>
+            <p style="max-width: 600px; margin: 0 auto; color: var(--gris-texto);">
+                Revive los momentos más especiales de nuestra primera jornada de inclusión y alegría en San Felipe.
+            </p>
+        </div>
+    </header>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item horizontal video-item" onclick="openLightbox('assets/images/primerencuentro/video1.mp4', 'video')">
+                    <video muted><source src="assets/images/primerencuentro/video1.mp4" type="video/mp4"></video>
+                    <div class="play-overlay"><i class="fas fa-play"></i></div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('assets/images/primerencuentro/foto1.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto1.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item vertical" onclick="openLightbox('assets/images/primerencuentro/foto2.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto2.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/primerencuentro/foto3.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto3.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item horizontal" onclick="openLightbox('assets/images/primerencuentro/foto4.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto4.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/primerencuentro/foto5.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto5.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item vertical" onclick="openLightbox('assets/images/primerencuentro/foto6.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto6.jpeg" alt="Galería">
+                </div>
+
+                <div class="gallery-item video-item" onclick="openLightbox('assets/images/primerencuentro/video2.mp4', 'video')">
+                    <video muted><source src="assets/images/primerencuentro/video2.mp4" type="video/mp4"></video>
+                    <div class="play-overlay"><i class="fas fa-play"></i></div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('assets/images/primerencuentro/foto7.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto7.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item horizontal" onclick="openLightbox('assets/images/primerencuentro/foto8.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto8.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/primerencuentro/foto9.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto9.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item vertical" onclick="openLightbox('assets/images/primerencuentro/foto10.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto10.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/primerencuentro/foto11.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto11.jpeg" alt="Galería">
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/primerencuentro/foto12.jpeg', 'img')">
+                    <img src="assets/images/primerencuentro/foto12.jpeg" alt="Galería">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <div class="lightbox-content" onclick="event.stopPropagation()"></div>
+    </div>
+
+<footer class="site-footer footer-interno">
+    <div class="container footer-content">
+        
+        <div class="footer-info">
+            <a href="index.html" class="footer-logo">Planeta<span>3.21</span></a>
+            <div class="social-wrapper">
+                <a href="https://instagram.com/planeta3.21" target="_blank" class="social-link ig">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/584127461104" target="_blank" class="social-link wa">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-nav">
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#muro">Muro de Gratitud</a></li>
+                <li><a href="index.html#equipo">Nuestro Equipo</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-nav">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="donaciones.html">Donar Ahora</a></li>
+                <li><a href="inscripcion.html">Inscripciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-credits">
+        <div class="container">
+            <div class="credits-flex">
+                <p>&copy; 2026 <strong>Planeta 3.21</strong>.</p>
+                <p class="yaracuy-tag">San Felipe, Yaracuy.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

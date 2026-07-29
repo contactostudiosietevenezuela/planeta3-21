@@ -1,0 +1,39 @@
+/* Contenedor principal */
+.logo-slider-8824 {
+  padding: 60px 0;
+  background: white;
+  width: 100%;
+  overflow: hidden;
+  cursor: grab;
+}
+
+.logo-slider-8824:active {
+  cursor: grabbing;
+}
+
+/* Forzar la transición lineal para que el movimiento sea constante y fluido */
+.swiper-container-8824 .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Ajustamos el ancho para que Swiper calcule bien el espacio */
+  width: auto !important; 
+  padding: 0 30px; /* Esto da el espacio entre logos */
+}
+
+.swiper-slide img {
+  width: 300px; /* El tamaño grande que pediste */
+  height: auto;
+  display: block;
+  user-select: none;
+  pointer-events: none; /* Evita que el mouse intente "arrastrar" la imagen individual */
+}
+
+/* Opcional: Centrar verticalmente si los logos tienen distintas proporciones */
+.swiper-wrapper {
+  align-items: center;
+}

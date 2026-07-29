@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Planeta 3.21</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+     <link rel="stylesheet" href="assets/css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="grey-bg">
+
+    <nav class="navbar-interna">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Planeta<span>3.21</span></a>
+            <a href="index.html" class="btn-volver">
+                <i class="fa-solid fa-arrow-left"></i> Volver
+            </a>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                
+                <div class="contact-info-card">
+                    <span class="section-tag azul">Hablemos</span>
+                    <h2 class="title-main">¿Tienes alguna <span>Duda?</span></h2>
+                    <p>Estamos aquí para escucharte y brindarte toda la información que necesites sobre nuestras actividades y programas de inclusión.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>San Felipe, Yaracuy, Venezuela.</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+58 412-7461104</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Correo</h4>
+                                <p>somosplaneta3.21@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>Nombre Completo</label>
+                            <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Asunto</label>
+                            <select id="asunto">
+                                <option value="Inscripción">Inscripción de Participante</option>
+                                <option value="Donación">Información sobre Donaciones</option>
+                                <option value="Voluntariado">Ser Voluntario</option>
+                                <option value="Otro">Otro Motivo</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Mensaje</label>
+                            <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-blue">
+                            Enviar a WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  <footer class="site-footer footer-interno">
+    <div class="container footer-content">
+        
+        <div class="footer-info">
+            <a href="index.html" class="footer-logo">Planeta<span>3.21</span></a>
+            <div class="social-wrapper">
+                <a href="https://instagram.com/planeta3.21" target="_blank" class="social-link ig">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/584127461104" target="_blank" class="social-link wa">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-nav">
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#muro">Muro de Gratitud</a></li>
+                <li><a href="index.html#equipo">Nuestro Equipo</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-nav">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="donaciones.html">Donar Ahora</a></li>
+                <li><a href="inscripcion.html">Inscripciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-credits">
+        <div class="container">
+            <div class="credits-flex">
+                <p>&copy; 2026 <strong>Planeta 3.21</strong>.</p>
+                <p class="yaracuy-tag">San Felipe, Yaracuy.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script>
+        // Script para enviar el formulario directo al WhatsApp de la fundación
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value;
+            const asunto = document.getElementById('asunto').value;
+            const mensaje = document.getElementById('mensaje').value;
+            const telefono = "584127461104";
+            
+            const texto = `Hola Planeta 3.21! Mi nombre es ${nombre}. Mi consulta es sobre: ${asunto}. Mensaje: ${mensaje}`;
+            const url = `https://wa.me/${telefono}?text=${encodeURIComponent(texto)}`;
+            
+            window.open(url, '_blank');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción Actividades | Planeta 3.21</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        /* Variables locales para asegurar consistencia */
+        :root {
+            --primary: #3aa0ff;
+            --dark: #1a1a1a;
+            --bg-light: #f4f7f6;
+        }
+
+        body { background-color: var(--bg-light); }
+
+        .form-section { 
+            padding: 120px 20px 60px; 
+            max-width: 800px; 
+            margin: auto; 
+            position: relative; 
+            z-index: 1; 
+        }
+
+        .form-card { 
+            background: white; 
+            padding: 40px; 
+            border-radius: 30px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05); 
+        }
+
+        .section-title { color: var(--dark); font-weight: 800; margin-bottom: 20px; text-align: center; }
+
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-group label { display: block; font-weight: 700; margin-bottom: 8px; color: var(--dark); font-size: 0.95rem; }
+        
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%; 
+            padding: 12px 15px; 
+            border: 2px solid #eee; 
+            border-radius: 12px;
+            font-family: 'Quicksand', sans-serif; 
+            font-size: 1rem; 
+            transition: 0.3s;
+            background: #fafafa;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { 
+            border-color: var(--primary); 
+            outline: none; 
+            background: #fff;
+        }
+        
+        .form-notice { 
+            background: #eef4fb; 
+            padding: 15px; 
+            border-radius: 12px; 
+            margin-bottom: 30px; 
+            font-size: 0.9rem; 
+            color: var(--primary); 
+            font-weight: 700; 
+            text-align: center;
+            border: 1px solid rgba(58, 160, 255, 0.2);
+        }
+        
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        
+        /* Botón estilo Planeta 3.21 */
+        .btn-submit { 
+            background: var(--primary); 
+            color: white; 
+            border: none; 
+            padding: 18px; 
+            border-radius: 50px; 
+            font-weight: 800; 
+            font-size: 1.1rem; 
+            cursor: pointer; 
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(58, 160, 255, 0.2);
+        }
+
+        .btn-submit:hover { transform: translateY(-3px); background: #2a8ae6; }
+        .btn-submit:disabled { background-color: #ccc; cursor: not-allowed; transform: none; box-shadow: none; }
+
+        .child-corner-image {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            max-width: 380px;
+            z-index: -1; 
+            pointer-events: none;
+            filter: drop-shadow(-10px 0 20px rgba(0,0,0,0.05));
+        }
+
+        @media (max-width: 768px) { 
+            .grid-2 { grid-template-columns: 1fr; } 
+            .child-corner-image { max-width: 220px; opacity: 0.6; }
+            .form-card { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+  <nav class="navbar-interna">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">Planeta<span>3.21</span></a>
+        
+        <div class="nav-actions">
+            <a href="index.html" class="btn-volver">
+                <i class="fa-solid fa-arrow-left"></i> Volver
+            </a>
+        </div>
+    </div>
+</nav>
+    <img src="assets/images/ninoinscripcion.png" alt="Niño Planeta 3.21" class="child-corner-image">
+
+    <section class="form-section">
+        <div class="form-card">
+            <h2 class="section-title">Registro de Participante</h2>
+             <h2 class="section-title">Este evento es en el marco del Dia Mundial del Sindrome de Down , y esta dirigido especificamente a esta comunidad</h2>
+            <div class="form-notice">
+                ⏳ Sincronizando cupos con San Felipe...
+            </div>
+
+            <form id="registrationForm">
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label>Nombre del Representante</label>
+                        <input type="text" name="rep_nombre" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label>WhatsApp / Teléfono</label>
+                        <input type="tel" name="rep_tel" placeholder="Ej: 0412-0000000" required>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label>Municipio</label>
+                        <input type="text" name="municipio" placeholder="Ej: Independencia, San Felipe..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Institución (Colegio)</label>
+                        <input type="text" name="institucion" placeholder="¿Dónde estudia?">
+                    </div>
+                </div>
+
+                <hr style="margin: 25px 0; border: 0; border-top: 1px solid #eee;">
+
+<div class="grid-2">
+    <div class="form-group">
+        <label>Nombre del Participante</label>
+        <input type="text" name="nombre_joven" required>
+    </div>
+    <div class="form-group">
+        <label>Edad</label>
+        <input type="number" name="edad_joven" min="0" max="99" required>
+    </div>
+</div>
+
+<div class="grid-2">
+    <div class="form-group">
+        <label>Género</label>
+        <select name="genero_joven" required>
+            <option value="" disabled selected>Seleccione...</option>
+            <option value="Femenino">Femenino</option>
+            <option value="Masculino">Masculino</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label>Talla de Camisa</label>
+        <select name="talla_joven" required>
+            <option value="" disabled selected>Seleccione talla...</option>
+            <option value="2">Talla 2</option>
+            <option value="4">Talla 4</option>
+            <option value="6">Talla 6</option>
+            <option value="8">Talla 8</option>
+            <option value="10">Talla 10</option>
+            <option value="12">Talla 12</option>
+            <option value="14">Talla 14</option>
+            <option value="S">S (Adulto)</option>
+            <option value="M">M (Adulto)</option>
+        </select>
+    </div>
+</div>
+
+                <div class="form-group">
+                    <label>¿Quién acompañará al joven?</label>
+                    <select name="quien_acompana" id="quien_acompana" required>
+                        <option value="El representante">Yo mismo (el representante)</option>
+                        <option value="Otro acompañante">Otra persona (indicar nombre abajo)</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="nombre_acomp_extra" style="display:none;">
+                    <label>Nombre del Acompañante Alternativo</label>
+                    <input type="text" name="nombre_alternativo" placeholder="Nombre completo del acompañante">
+                </div>
+
+                <div class="form-group">
+                    <label>¿Cuenta con transporte propio?</label>
+                    <select name="transporte" required>
+                        <option value="si">Sí, cuento con transporte</option>
+                        <option value="no">No, requiero apoyo / transporte público</option>
+                    </select>
+                </div>
+
+                <h3 style="margin: 30px 0 15px; color: var(--primary); font-weight: 800;">Información Médica</h3>
+                
+                <div class="form-group">
+                    <label>¿Alguna alergia alimenticia?</label>
+                    <input type="text" name="alergias" placeholder="Ej: Gluten, maní... o 'Ninguna'">
+                </div>
+
+                <div class="form-group">
+                    <label>Condiciones Médicas</label>
+                    <textarea name="condiciones" rows="2" placeholder="Asma, convulsiones, medicación actual..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>¿Cómo nos conociste?</label>
+                    <select name="origen" required>
+                        <option value="Instagram">Instagram</option>
+                        <option value="WhatsApp">WhatsApp</option>
+                        <option value="Recomendación">Recomendación de un amigo</option>
+                        <option value="Otro">Otro medio</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="submitBtn" class="btn-submit" style="width: 100%; margin-top: 10px;">Completar Inscripción</button>
+            </form>
+        </div>
+    </section>
+
+<footer class="site-footer footer-interno">
+    <div class="container footer-content">
+        
+        <div class="footer-info">
+            <a href="index.html" class="footer-logo">Planeta<span>3.21</span></a>
+            <div class="social-wrapper">
+                <a href="https://instagram.com/planeta3.21" target="_blank" class="social-link ig">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/584127461104" target="_blank" class="social-link wa">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-nav">
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#muro">Muro de Gratitud</a></li>
+                <li><a href="index.html#equipo">Nuestro Equipo</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-nav">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="donaciones.html">Donar Ahora</a></li>
+                <li><a href="inscripcion.html">Inscripciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-credits">
+        <div class="container">
+            <div class="credits-flex">
+                <p>&copy; 2026 <strong>Planeta 3.21</strong>.</p>
+                <p class="yaracuy-tag">San Felipe, Yaracuy.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="assets/js/database.js"></script>
+</body>
+</html>

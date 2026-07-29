@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donar | Planeta 3.21</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        .donation-container { padding: 120px 20px; max-width: 600px; margin: auto; text-align: center; }
+        .payment-card { 
+            background: white; padding: 40px; border-radius: 30px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-top: 8px solid var(--primary); 
+            margin-top: 40px;
+        }
+        .qr-box { 
+            background: #f4f7f6; margin: 25px 0; padding: 20px; 
+            border-radius: 20px; border: 2px dashed #ddd;
+        }
+        .qr-box img { max-width: 250px; width: 100%; display: block; margin: auto; border-radius: 10px; }
+        
+        .info-pago { text-align: left; font-size: 1.1rem; line-height: 2; background: #fff; padding: 10px; }
+        
+        .copy-row { 
+            display: flex; justify-content: space-between; align-items: center; 
+            margin-bottom: 10px; padding: 8px 12px; background: #f9f9f9; border-radius: 10px;
+        }
+        .copy-btn {
+            background: var(--primary); color: white; border: none; padding: 5px 12px;
+            border-radius: 8px; font-size: 0.8rem; cursor: pointer; font-family: 'Quicksand', sans-serif;
+            font-weight: bold; transition: 0.2s;
+        }
+        .copy-btn.copied { background: #25D366; }
+
+        .ws-button { 
+            background: #25D366; color: white; padding: 18px; border-radius: 15px; 
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            text-decoration: none; font-weight: bold; margin-top: 30px; transition: 0.3s; font-size: 1.1rem;
+        }
+        .ws-button:hover { background: #128C7E; transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+
+ <nav class="navbar-interna">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">Planeta<span>3.21</span></a>
+        
+        <div class="nav-actions">
+            <a href="index.html" class="btn-volver">
+                <i class="fa-solid fa-arrow-left"></i> Volver
+            </a>
+        </div>
+    </div>
+</nav>
+
+    <section class="donation-container">
+        <span class="top-tag" style="background: var(--accent); color: white; padding: 5px 15px; border-radius: 20px; font-weight: bold;">Tu apoyo cuenta</span>
+        <h2 class="section-title" style="margin-top: 15px;">Canal de Recaudación</h2>
+
+        <div class="payment-card">
+            <h3 style="color: var(--primary); margin-bottom: 20px;">🇻🇪 Pago Móvil</h3>
+            
+            <div class="qr-box">
+                <img src="assets/images/qrpago.png" alt="QR Pago Móvil">
+                <p style="font-size: 0.8rem; color: #888; margin-top: 10px;">Escanea o copia los datos abajo</p>
+            </div>
+
+            <div class="info-pago">
+                <div class="copy-row">
+                    <span><strong>Banco:</strong> 0172 - Bancamiga</span>
+                </div>
+                <div class="copy-row">
+                    <span><strong>Cédula:</strong> <span class="data-text">27529367</span></span>
+                    <button class="copy-btn" onclick="copyText('27529367', this)">Copiar</button>
+                </div>
+                <div class="copy-row">
+                    <span><strong>Teléfono:</strong> <span class="data-text">04127461104</span></span>
+                    <button class="copy-btn" onclick="copyText('04127461104', this)">Copiar</button>
+                </div>
+            </div>
+
+            <div style="margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+                <p style="font-weight: 600; color: #666;">¿Ya realizaste tu aporte?</p>
+                <a href="https://wa.me/584127461104?text=Hola%20Planeta%203.21,%20aquí%20adjunto%20mi%20comprobante" target="_blank" class="ws-button">
+                    📱 Enviar Comprobante
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function copyText(text, btn) {
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = btn.innerText;
+                btn.innerText = "¡Copiado!";
+                btn.classList.add('copied');
+                
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.remove('copied');
+                }, 2000);
+            });
+        }
+    </script>
+
+</body>
+</html>

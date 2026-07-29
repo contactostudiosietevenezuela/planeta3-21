@@ -1,0 +1,57 @@
+/* RESET PARA V3 */
+.section-med-v3 { padding: 80px 0; background: #ffffff; width: 100%; overflow: hidden; }
+.container-v3 { max-width: 1200px; margin: 0 auto; width: 100%; }
+
+.header-v3 { text-align: center; margin-bottom: 40px; }
+.tag-v3 { background: #f0f7ff; color: #3aa0ff; padding: 6px 20px; border-radius: 50px; font-weight: 700; font-size: 0.8rem; }
+.title-v3 { font-size: 2.2rem; color: #1a2b3c; margin-top: 15px; }
+.title-v3 span { color: #3aa0ff; }
+
+/* Configuración Swiper */
+.swiper-med-v3 { padding: 30px 0 60px 0 !important; width: 100%; }
+
+.slide-v3 { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    height: auto; /* Permite que el slide se adapte al contenido */
+}
+
+.card-v3 {
+    background: #fff;
+    width: 290px; 
+    border-radius: 35px;
+    padding: 20px;
+    text-decoration: none;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.img-v3 { position: relative; width: 100%; height: 260px; border-radius: 25px; overflow: hidden; margin-bottom: 20px; border: 4px solid #f8fbff; }
+.img-v3 img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.icon-v3 { position: absolute; bottom: 10px; right: 10px; width: 45px; height: 45px; background: #3aa0ff; color: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 3px solid #fff; box-shadow: 0 5px 15px rgba(58,160,255,0.3); }
+
+.info-v3 h3 { font-size: 1.1rem; color: #1a2b3c; margin-bottom: 5px; font-weight: 800; }
+.spec-v3 { display: block; color: #3aa0ff; font-weight: 700; font-size: 0.8rem; text-transform: uppercase; margin-bottom: 10px; }
+.id-v3 { background: #f1f4f8; padding: 4px 15px; border-radius: 50px; font-size: 0.75rem; color: #888; font-weight: 600; display: inline-block; }
+.link-v3 { margin-top: 15px; color: #3aa0ff; font-size: 0.85rem; font-weight: 700; display: flex; align-items: center; gap: 8px; justify-content: center; }
+
+/* RESPONSIVE CORREGIDO */
+@media (max-width: 768px) {
+    .card-v3 { 
+        width: 280px; /* Ancho fijo ligeramente menor para móviles pequeños */
+        margin: 0; /* Swiper controla los márgenes */
+    }
+    .title-v3 { font-size: 1.8rem; padding: 0 20px; }
+    
+    /* Efecto opcional: resalta la card central en móvil */
+    .swiper-slide-active .card-v3 {
+        transform: scale(1.05);
+        border-color: #3aa0ff22;
+    }
+}
